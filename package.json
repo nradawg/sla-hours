@@ -1,0 +1,17 @@
+{
+  "name": "sla-hours",
+  "version": "0.1.0",
+  "description": "Compute SLA due times in business hours across weekends, holidays, and DST transitions by re-resolving each day's wall-clock window instead of deriving future windows from epoch offsets.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["sla", "business-hours", "timezone", "dst", "holidays", "due-date", "deadline"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/nradawg/sla-hours.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
